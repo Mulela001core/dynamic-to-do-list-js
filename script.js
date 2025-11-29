@@ -77,7 +77,7 @@ document.addEventListener('DOMContentLoaded', () => {
         taskInput.value = '';
     }
 
-    -
+    
     //Event Listeners
       addButton.addEventListener('click', addTask);
 
