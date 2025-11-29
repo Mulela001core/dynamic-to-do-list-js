@@ -1,4 +1,3 @@
-
  // Setup Event Listener for Page Load:
     document.addEventListener('DOMContentLoaded', () => {
 
@@ -16,13 +15,14 @@ const taskInput = document.getElementById('task-input');
                     return;
                 }
 
-                // Task Creation and Removal:
+                 // Task Creation and Removal:
                 const listItem = document.createElement('li');
                 listItem.textContent = taskText;
 
                 const removeButton = document.createElement('button');
                 removeButton.textContent = "Remove";
-                removeButton.className = 'remove-btn';
+                // Add the class using classList.add() as 
+                removeButton.classList.add('remove-btn');
 
                 removeButton.onclick = function() {
                     taskList.removeChild(listItem);
@@ -30,6 +30,7 @@ const taskInput = document.getElementById('task-input');
 
                 listItem.appendChild(removeButton);
                 taskList.appendChild(listItem);
+
 
                 // Clear the task input field:
                 taskInput.value = '';
